@@ -1,0 +1,10 @@
+TAREA
+1. ¿Qué es computador?
+2. ¿Qué es hardware?
+3. ¿Qué es software?
+4. ¿Qué es CPU y cuáles son sus componentes?
+5. ¿Qué son dispositivos de almacenamiento primarios y secundarios?
+6. ¿Qué es ROM y RAM?
+7. ¿Qué son tipos de datos y cómo se clasifican?
+8. ¿Qué son lenguajes de programación compilados e interpretados?
+9. Hacer el algoritmo de la Serie Fibonacci para el ciclo repetir y para
