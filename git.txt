@@ -3,6 +3,9 @@ git init
 git add README.md
 git commit -m "Clase 1, curso de programación ingeniería A_UCV"
 git branch -M main
+
+git remote remove origin
+
 git remote add origin https://github.com/duquehenry/CURSO_PROGRAMACI-N_INGENIER-A_UCV.git
 git push -u origin main
 
