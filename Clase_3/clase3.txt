@@ -1,0 +1,339 @@
+
+----------------------
+aplicación
+----------------------
+entorno virtual
+----------------------
+interprete de python
+----------------------
+sistema operativo
+----------------------
+
+Instalación entorno virtual
+
+python -m venv .venv
+
+Activación desde command prompt:
+ .venv\bin\activate
+
+En Canaima Linux (que está basado en Debian), el comando más directo en Bash para verificar si tienes Python 3 instalado y qué versión es:
+
+```bash
+python3 --version
+```
+
+### Comandos útiles adicionales para tu entorno virtual
+
+* **Verificar la ruta exacta del ejecutable:**
+  ```bash
+  which python3
+  ```
+* **Verificar si tienes el módulo `venv` (necesario en sistemas Debian/Canaima para crear el entorno virtual):**
+  ```bash
+  python3 -m venv --help
+  ```
+* **Si el comando anterior da error** (muy común en instalaciones base de Debian/Canaima donde `venv` viene separado), instálalo con:
+  ```bash
+  sudo apt update && sudo apt install python3-venv python3-pip
+  ```
+
+Una vez que `python3 --version` te devuelva algo como `Python 3.x.x` y tengas `python3-venv` disponible, ya podrás crear tu entorno con `python3 -m venv .venv` y activarlo con `source .venv/bin/activate`.
+
+****** INSTALACIÓN ******
+python3 -m venv .venv
+***** ACTIVACIÓN ********
+source .venv/bin/activate
+
+canaima linux
+python3 --version
+which python3
+python3 -m venv --help
+sudo apt update && sudo apt install python3-venv python3-pip
+
+
+
+Para listar el contenido de un directorio en Bash, el comando estándar es `ls`.
+
+```bash
+ls
+```
+
+### Variantes más útiles para tu flujo (incluyendo `.venv`)
+
+* **Ver archivos ocultos (como `.venv` o `.gitignore`):**
+  ```bash
+  ls -la
+  ```
+* **Ver detalle (permisos, tamaño legible, fecha):**
+  ```bash
+  ls -lh
+  ```
+* **Diferenciar carpetas con `/` y ejecutables con `*`:**
+  ```bash
+  ls -laF
+  ```
+* **Listar una ruta específica sin moverte de carpeta:**
+  ```bash
+  ls -la ~/Desktop/"Programación UCV"
+  ```
+
+### Verificar si ya existe tu entorno virtual
+
+```bash
+ls -la .venv/bin/activate
+```
+
+Si existe, la terminal te devolverá la ruta `.venv/bin/activate`; si no, verás un mensaje de que no existe el archivo o directorio.
+
+
+(.venv) C:\Users\duque\Documents\Henry Duque\CURSO_PROGRAMACIÓN_INGENIERÍA_UCV>python
+Python 3.12.2 (tags/v3.12.2:6abddd9, Feb  6 2024, 21:26:36) [MSC v.1937 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+Ctrl click to launch VS Code Native REPL (https://aka.ms/python-native-repl)
+>>> quit()
+
+(.venv) C:\Users\duque\Documents\Henry Duque\CURSO_PROGRAMACIÓN_INGENIERÍA_UCV>python
+Python 3.12.2 (tags/v3.12.2:6abddd9, Feb  6 2024, 21:26:36) [MSC v.1937 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+Ctrl click to launch VS Code Native REPL (https://aka.ms/python-native-repl)
+>>> help
+Type help() for interactive help, or help(object) for help about object.
+>>> help()
+Welcome to Python 3.12's help utility! If this is your first time using
+Python, you should definitely check out the tutorial at
+https://docs.python.org/3.12/tutorial/.
+
+Enter the name of any module, keyword, or topic to get help on writing
+Python programs and using Python modules.  To get a list of available
+modules, keywords, symbols, or topics, enter "modules", "keywords",
+"symbols", or "topics".
+
+Each module also comes with a one-line summary of what it does; to list
+the modules whose name or summary contain a given string such as "spam",
+enter "modules spam".
+
+To quit this help utility and return to the interpreter,
+enter "q" or "quit".
+
+help> help modules 
+No Python documentation found for 'help modules'.
+Use help() to get the interactive help utility.
+Use help(str) for help on the str class.
+
+help> modules
+
+Please wait a moment while I gather a list of all available modules...
+
+test_sqlite3: testing with SQLite version 3.43.1
+__future__          _testinternalcapi   functools           rlcompleter
+__hello__           _testmultiphase     gc                  runpy
+__phello__          _testsinglephase    genericpath         sched
+_abc                _thread             getopt              secrets
+_aix_support        _threading_local    getpass             select
+_ast                _tkinter            gettext             selectors
+_asyncio            _tokenize           glob                shelve
+_bisect             _tracemalloc        graphlib            shlex
+_blake2             _typing             gzip                shutil
+_bz2                _uuid               hashlib             signal
+_codecs             _warnings           heapq               site
+_codecs_cn          _weakref            hmac                smtplib
+_codecs_hk          _weakrefset         html                sndhdr
+_codecs_iso2022     _winapi             http                socket
+_codecs_jp          _wmi                idlelib             socketserver
+_codecs_kr          _xxinterpchannels   imaplib             sqlite3
+_codecs_tw          _xxsubinterpreters  imghdr              sre_compile
+_collections        _zoneinfo           importlib           sre_constants
+_collections_abc    abc                 inspect             sre_parse
+_compat_pickle      aifc                io                  ssl
+_compression        antigravity         ipaddress           stat
+_contextvars        argparse            itertools           statistics
+_csv                array               json                string
+_ctypes             ast                 keyword             stringprep
+_ctypes_test        asyncio             lib2to3             struct
+_datetime           atexit              linecache           subprocess
+_decimal            audioop             locale              sunau
+_elementtree        base64              logging             symtable
+_functools          bdb                 lzma                sys
+_hashlib            binascii            mailbox             sysconfig
+_heapq              bisect              mailcap             tabnanny
+_imp                builtins            marshal             tarfile
+_io                 bz2                 math                telnetlib
+_json               cProfile            mimetypes           tempfile
+_locale             calendar            mmap                test
+_lsprof             cgi                 modulefinder        textwrap
+_lzma               cgitb               msilib              this
+_markupbase         chunk               msvcrt              threading
+_md5                cmath               multiprocessing     time
+_msi                cmd                 netrc               timeit
+_multibytecodec     code                nntplib             tkinter
+_multiprocessing    codecs              nt                  token
+_opcode             codeop              ntpath              tokenize
+_operator           collections         nturl2path          tomllib
+_osx_support        colorsys            numbers             trace
+_overlapped         compileall          opcode              traceback
+_pickle             concurrent          operator            tracemalloc
+_py_abc             configparser        optparse            tty
+_pydatetime         contextlib          os                  turtle
+_pydecimal          contextvars         pathlib             turtledemo
+_pyio               copy                pdb                 types
+_pylong             copyreg             pickle              typing
+_queue              crypt               pickletools         unicodedata
+_random             csv                 pip                 unittest
+_sha1               ctypes              pipes               urllib
+_sha2               curses              pkgutil             uu
+_sha3               dataclasses         platform            uuid
+_signal             datetime            plistlib            venv
+_sitebuiltins       dbm                 poplib              warnings
+_socket             decimal             posixpath           wave
+_sqlite3            difflib             pprint              weakref
+_sre                dis                 profile             webbrowser
+_ssl                doctest             pstats              winreg
+_stat               email               pty                 winsound
+_statistics         encodings           py_compile          wsgiref
+_string             ensurepip           pyclbr              xdrlib
+_strptime           enum                pydoc               xml
+_struct             errno               pydoc_data          xmlrpc
+_symtable           faulthandler        pyexpat             xxsubtype
+_testbuffer         filecmp             queue               zipapp
+_testcapi           fileinput           quopri              zipfile
+_testclinic         fnmatch             random              zipimport
+_testconsole        fractions           re                  zlib
+_testimportmultiple ftplib              reprlib             zoneinfo
+
+Enter any module name to get more help.  Or, type "modules spam" to search
+for modules whose name or summary contain the string "spam".
+
+help> keywords
+
+Here is a list of the Python keywords.  Enter any keyword to get more help.
+
+False               class               from                or
+None                continue            global              pass
+True                def                 if                  raise
+and                 del                 import              return
+as                  elif                in                  try
+assert              else                is                  while
+async               except              lambda              with
+await               finally             nonlocal            yield
+break               for                 not                 
+
+help> symbols
+
+Here is a list of the punctuation symbols which Python assigns special meaning
+to. Enter any symbol to get more help.
+
+!=                  +                   <=                  __
+"                   +=                  <>                  `
+"""                 ,                   ==                  b"
+%                   -                   >                   b'
+%=                  -=                  >=                  f"
+&                   .                   >>                  f'
+&=                  ...                 >>=                 j
+'                   /                   @                   r"
+'''                 //                  J                   r'
+(                   //=                 [                   u"
+)                   /=                  \                   u'
+*                   :                   ]                   |
+**                  <                   ^                   |=
+**=                 <<                  ^=                  ~
+*=                  <<=                 _                   
+
+help> topics
+
+Here is a list of available topics.  Enter any topic name to get more help.
+
+ASSERTION           DELETION            LOOPING             SHIFTING
+ASSIGNMENT          DICTIONARIES        MAPPINGMETHODS      SLICINGS
+ATTRIBUTEMETHODS    DICTIONARYLITERALS  MAPPINGS            SPECIALATTRIBUTES
+ATTRIBUTES          DYNAMICFEATURES     METHODS             SPECIALIDENTIFIERS
+AUGMENTEDASSIGNMENT ELLIPSIS            MODULES             SPECIALMETHODS
+BASICMETHODS        EXCEPTIONS          NAMESPACES          STRINGMETHODS
+BINARY              EXECUTION           NONE                STRINGS
+BITWISE             EXPRESSIONS         NUMBERMETHODS       SUBSCRIPTS
+BOOLEAN             FLOAT               NUMBERS             TRACEBACKS
+CALLABLEMETHODS     FORMATTING          OBJECTS             TRUTHVALUE
+CALLS               FRAMEOBJECTS        OPERATORS           TUPLELITERALS
+CLASSES             FRAMES              PACKAGES            TUPLES
+CODEOBJECTS         FUNCTIONS           POWER               TYPEOBJECTS
+COMPARISON          IDENTIFIERS         PRECEDENCE          TYPES
+COMPLEX             IMPORTING           PRIVATENAMES        UNARY
+CONDITIONAL         INTEGER             RETURNING           UNICODE
+CONTEXTMANAGERS     LISTLITERALS        SCOPING             
+CONVERSIONS         LISTS               SEQUENCEMETHODS     
+DEBUGGING           LITERALS            SEQUENCES           
+
+help> 
+
+You are now leaving help and returning to the Python interpreter.
+If you want to ask for help on a particular object directly from the
+interpreter, you can type "help(object)".  Executing "help('string')"
+has the same effect as typing a particular string at the help> prompt.
+>>> nombre 
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+NameError: name 'nombre' is not defined
+>>> nombre="Sofia"
+>>> edad=18 
+>>> estatura=1.58
+>>> estudiante=True
+>>> type
+<class 'type'>
+>>> type(nombre)
+<class 'str'>
+>>> type(edad)     
+<class 'int'>
+>>> type(estatura)
+<class 'float'>
+>>> type(estudiante)
+<class 'bool'>
+>>> quit()
+
+(.venv) C:\Users\duque\Documents\Henry Duque\CURSO_PROGRAMACIÓN_INGENIERÍA_UCV>
+
+python -m idlelib
+
+
+Python 3.12.2 (tags/v3.12.2:6abddd9, Feb  6 2024, 21:26:36) [MSC v.1937 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license()" for more information.
+nombre
+Traceback (most recent call last):
+  File "<pyshell#0>", line 1, in <module>
+    nombre
+NameError: name 'nombre' is not defined
+nombre="Sofia"
+edad=18
+estatura=1.58
+estudiante=True
+type(nombre)
+<class 'str'>
+type(edad)
+<class 'int'>
+type(estatura)
+<class 'float'>
+type(estudiante)
+<class 'bool'>
+nombre.center(80,'*')
+'*************************************Sofia**************************************'
+nombre.count("a")
+1
+quit()
+
+En **Canaima Linux** (basado en Debian), normalmente **no basta** con asumir que `python3 -m idlelib` funciona de entrada: en muchas instalaciones base de Debian/Canaima el paquete de IDLE viene separado del intérprete principal, por lo que suele requerir instalación previa.
+
+La forma más rápida de saberlo es probarlo directo en Bash; si falta, instalar `idle3` (y verificar `python3-tk`, ya que IDLE depende de Tkinter para su interfaz gráfica).
+
+1. **Comprobar si idlelib ya está disponible:** Prueba directa.
+Ejecuta `python3 -m idlelib` en la terminal.
+    *Verificación:* Si se abre la ventana de IDLE (Python Shell), ya está listo y no necesitas instalar nada.
+
+2. **Instalar IDLE y Tkinter desde APT:** Si devuelve No module named idlelib.
+Actualiza índices e instala los paquetes correspondientes:
+    `sudo apt update && sudo apt install idle3 python3-tk`
+    *Verificación:* El comando termina sin errores de dependencias y `python3 -m idlelib` abre el editor.
+
+3. **Evitar depender de IDLE dentro de .venv:** Si estás dentro de un entorno virtual.
+En entornos virtuales (`venv`), lo habitual es ejecutar scripts o REPL desde la terminal (`python script.py` o `python -m pip ...`) en vez de lanzar IDLE desde el entorno.
+    *Verificación:* `which python` apunta a la ruta `.venv/bin/python` y ejecuta tu código sin requerir GUI.
+
+Si al intentar instalar o abrir te sale un error de repositorios, versión de Python o falta de entorno gráfico (por ejemplo por SSH), comparte una captura o el texto exacto del error.
+
