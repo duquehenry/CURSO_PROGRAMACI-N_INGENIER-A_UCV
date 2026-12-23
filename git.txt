@@ -1,7 +1,7 @@
 echo "# CURSO_PROGRAMACI-N_INGENIER-A_UCV" >> README.md
 git init
 git add README.md
-git commit -m "Clase 1, curso de programación ingeniería A_UCV"
+git commit -m "Clase 1, curso de programación ingeniería UCV"
 git branch -M main
 
 git remote remove origin

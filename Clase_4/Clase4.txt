@@ -1,0 +1,6 @@
+Activar entoro virtual:
+.venv\scripts\activate
+
+Acceder al idle
+python -m idlelib
+
